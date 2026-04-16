@@ -96,7 +96,7 @@ body {
     position: relative;
 }
 
-.container-input.active {
+.container-input.hidden {
     display: none;
 }
 
