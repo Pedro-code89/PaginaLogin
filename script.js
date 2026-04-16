@@ -3,9 +3,9 @@ const menu = document.querySelector('.container-input');
 const fechar = document.querySelector('.btn-fechar');
 
 btn.addEventListener('click', () => {
-    menu.classList.toggle('active');
+    menu.classList.remove('active');
 });
 
 fechar.addEventListener('click', () => {
-    menu.classList.toggle('active');
+    menu.classList.add('active');
 });
