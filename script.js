@@ -1,12 +1,13 @@
-const btn = document.querySelector('.btn-log');
-const menu = document.querySelector('.container-input');
-const fechar = document.querySelector('.btn-fechar');
+const btnLogin = document.querySelector('.btnLogin');
+const formulario = document.querySelector('.formulario');
+const btnfechar = document.querySelector('.btnfechar');
 
 
-fechar.addEventListener('click', () => {
-    menu.classList.add('hidden');
+btnfechar.addEventListener('click', () => {
+    formulario.classList.add('hidden');
 });
 
-btn.addEventListener('click', () => {
-    menu.classList.remove('hidden');
+
+btnLogin.addEventListener('click', () => {
+    formulario.classList.remove('hidden');
 });

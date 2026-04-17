@@ -1,3 +1,6 @@
+/* FONTE IMPORTADA DO GOOGLE */
+
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swaphttps://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
 
 
@@ -7,6 +10,10 @@
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
 }
+
+
+/* CORPO DO SITE */
+
 
 body {
     display: flex;
@@ -33,6 +40,10 @@ body {
     overflow: hidden;
 }
 
+
+/* CABEÇALHO DO SITE */
+
+
 .header-container {
     display: flex;
     align-items: center;
@@ -52,12 +63,20 @@ body {
     color: #fff;
 }
 
+
+/* TÍTULO NO CABEÇALHO */
+
+
 .title-logo {
     font-size: 2.2rem;
     user-select: none;
 }
 
-.btn-log {
+
+/* BOTÃO DE LOGIN DO CABEÇALHO */
+
+
+.btnLogin {
     height: 40px;
     width: 110px;
 
@@ -67,86 +86,51 @@ body {
     cursor: pointer;
 
     color: #fff;
-    font-size: 1.1em;
+    font-size: 1.1rem;
 
     border-radius: 6px;
-    margin-left: 40px;
+    margin: 20px;
 
     transition: all .3s;
 }
 
-.btn-log:hover {
+
+.btnLogin:hover {
     background-color: #fff;
     color: rgb(14, 14, 110);
 }
 
 
-
 /* ESTILIZAÇÃO DO USÚARIO/LOGIN */
 
 
-.container-input {
+/* FORMULÁRIO COM OS INPUT */
+
+
+.formulario {
     width: 350px;
     padding: 30px;
     margin: 30px;
-    border-radius: 5px;
+    border-radius: 7px;
     background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(40px);
     border: 2px solid #fff;
     position: relative;
 }
 
-.container-input.hidden {
+
+/* PARTE DO JAVASCRIPT */
+
+
+.formulario.hidden {
     display: none;
 }
 
-/* TITULO */
-.container-input h2 {
-    text-align: center;
-    margin-bottom: 10px;
-}
 
-/* INPUT */
-.input-box {
-    margin-bottom: 25px;
-}
+/* BOTÃO DE FECHAR DENTRO DO FORMULÁRIO: X */
 
-.input-box label {
-    display: block;
-    margin-bottom: 5px;
-    font-size: 14px;
-}
 
-.input-box input {
-    width: 100%;
-    padding: 8px 0;
-    background: transparent;
-    border: none;
-    border-bottom: 2px solid #000;
-    outline: none;
-    font-size: 16px;
-}
-
-/* REMEMBER */
-.remember {
-    display: flex;
-    justify-content: space-between;
-    font-size: 14px;
-    margin-bottom: 20px;
-}
-
-/* BOTÃO */
-.btn {
-    width: 100%;
-    padding: 10px;
-    background: #1f2b3a;
-    border: none;
-    color: #fff;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-.btn-fechar {
+.btnfechar {
     position: absolute;
     top: 0;
     right: 0;
@@ -158,18 +142,82 @@ body {
     border: none;
 }
 
-.btn-fechar svg {
+
+.btnfechar svg {
     color: #fff;
 }
 
-/* REGISTER */
-.register {
+
+/* TITULO DO FORMULÁRIO */
+
+
+.formulario h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+/* INPUT */
+
+
+.input-box {
+    margin-bottom: 25px;
+}
+
+
+.input-box label {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+
+.input-box input {
+    width: 100%;
+    padding: 8px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #000;
+    outline: none;
+    font-size: 16px;
+}
+
+
+/* RELEMBRE-ME */
+
+
+.remember {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* BOTÃO DE LOGIN DO FORMULÁRIO*/
+
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background: #1f2b3a;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* LINK PRA REGISTRO */
+
+
+.register-link {
     text-align: center;
     margin-top: 15px;
     font-size: 14px;
 }
 
-.register a {
+
+.register-link a {
     text-decoration: none;
     font-weight: bold;
 }
